@@ -1,0 +1,73 @@
+.dropdown {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  position: relative;
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight: 300;
+}
+
+.dropdown__value {
+  color: #fff;
+  background: gray;
+  box-sizing: border-box;
+  padding: 10px;
+  display: inline-block;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.dropdown__value:hover {
+  background: darkgray;
+}
+
+.dropdown__value:after {
+  content: '\21E9';
+
+  margin-left: 5px;
+}
+
+.dropdown__list {
+  display: none;
+  position: absolute;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  top: 100%;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: calc(100% + 20px);
+
+  max-width: 220px;
+
+  border: 1px solid gray;
+  border-bottom: none;
+  border-radius: 4px;
+  background-color: #fff;
+  z-index: 1000;
+}
+
+.dropdown__link {
+  display: block;
+  text-decoration: none;
+  color: black;
+  padding: 5px 10px;
+  box-sizing: border-box;
+  border-bottom: 1px solid gray;
+  transition: background 0.3s;
+}
+
+.dropdown__link:hover {
+  background-color: #f0f0f0;
+}
+
+.dropdown__list_active {
+  display: block;
+}
+
+.card {
+  text-align: center;
+}
